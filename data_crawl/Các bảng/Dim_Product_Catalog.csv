@@ -1,0 +1,567 @@
+﻿Product_Catalog_ID,Branch_ID,Product_Catalog
+1,1, Máy giặt
+2,1, Hàng KM HA
+3,1, Tủ lạnh
+4,1, Điều hoà
+5,2, Máy giặt
+6,2, Tủ lạnh
+7,2, Điều hoà
+8,3, Máy giặt
+9,3, Hàng KM HA
+10,3, Tủ lạnh
+11,3, Điều hoà
+12,4, Máy giặt
+13,4, Hàng KM HA
+14,4, Tủ lạnh
+15,4, Điều hoà
+16,4,Phụ kiện HA
+17,5, Máy giặt
+18,5, Hàng KM HA
+19,5,Hút mùi-ẩm-lọc KK
+20,5, Tủ lạnh
+21,5, Điều hoà
+22,5,Phụ kiện HA
+23,6, Máy giặt
+24,6, Hàng KM HA
+25,6, Tủ lạnh
+26,6, Điều hoà
+27,6, Tủ đông- mát
+28,7, Máy giặt
+29,7, Hàng KM HA
+30,7,Hút mùi-ẩm-lọc KK
+31,7, Tủ lạnh
+32,8, Máy giặt
+33,8, Hàng KM HA
+34,8,Hút mùi-ẩm-lọc KK
+35,8, Tủ lạnh
+36,8, Điều hoà
+37,8, Lọc không khí
+38,9, Máy giặt
+39,10, Hàng KM HA
+40,11, Hàng KM HA
+41,12, Hàng KM HA
+42,13, Hàng KM HA
+43,13,Phụ kiện HA
+44,14, Hàng KM HA
+45,14, Tủ đông- mát
+46,15, Hàng KM HA
+47,15, Tủ đông- mát
+48,16, Hàng KM HA
+49,17, Hàng KM HA
+50,18, Hàng KM HA
+51,19, Hàng KM HA
+52,19, Điều hoà
+53,20, Hàng KM HA
+54,21, Hàng KM HA
+55,22, Hàng KM HA
+56,23, Hàng KM HA
+57,23, Tủ lạnh
+58,23, Điều hoà
+59,24, Hàng KM HA
+60,25, Hàng KM HA
+61,25, Tủ đông- mát
+62,26, Hàng KM HA
+63,27, Hàng KM HA
+64,28, Hàng KM HA
+65,29, Hàng KM HA
+66,29, Tủ lạnh
+67,29, Điều hoà
+68,30, Hàng KM HA
+69,31, Hàng KM HA
+70,32,Hút mùi-ẩm-lọc KK
+71,32, Quạt mát
+72,32, Bếp điện
+73,32, Sưởi- quạt sưởi
+74,32, Bình nóng lạnh
+75,32, Hàng KM GD
+76,32,Cây nước-Lọc nước
+77,32, Phụ kiện
+78,32,Nồi-Chảo-Vỉ nướng
+79,32, Máy xay- vắt-pha
+80,32, Ấm- bình thủy
+81,32, Nồi cơm điện
+82,32, Máy sấy- rửa bát
+83,32, Bàn là
+84,32, Bếp ga
+85,32,Lò nướng
+86,33,Hút mùi-ẩm-lọc KK
+87,33, Bếp điện
+88,33, Hàng KM GD
+89,33, Máy sấy- rửa bát
+90,34,Hút mùi-ẩm-lọc KK
+91,34, Quạt mát
+92,34, Bếp điện
+93,34, Sưởi- quạt sưởi
+94,34, Hàng KM GD
+95,34,Cây nước-Lọc nước
+96,34,Nồi-Chảo-Vỉ nướng
+97,34,Thiêt bị điện- cơ
+98,34, Máy xay- vắt-pha
+99,34, Máy sấy tóc
+100,34, Ấm- bình thủy
+101,34, Nồi cơm điện
+102,34, Máy sấy- rửa bát
+103,34, Bàn là
+104,34, Bếp ga
+105,35,Hút mùi-ẩm-lọc KK
+106,35, Bếp điện
+107,35, Hàng KM GD
+108,35,Nồi-Chảo-Vỉ nướng
+109,35, Máy xay- vắt-pha
+110,35, Máy sấy tóc
+111,35, Ấm- bình thủy
+112,35, Nồi cơm điện
+113,35,Hút bụi- lau nhà
+114,35, Bàn là
+115,36,Hút mùi-ẩm-lọc KK
+116,36, Hàng KM GD
+117,36,Cây nước-Lọc nước
+118,37,Hút mùi-ẩm-lọc KK
+119,37, Bếp điện
+120,37, Hàng KM GD
+121,37, Lò Vi sóng
+122,37, Máy xay- vắt-pha
+123,37, Máy sấy- rửa bát
+124,37,Hút bụi- lau nhà
+125,37, Bếp ga
+126,37,Lò nướng
+127,37, Ấm- bình thủy
+128,37, Bàn là
+129,37,Tủ rượu
+130,38,Hút mùi-ẩm-lọc KK
+131,38, Hàng KM GD
+132,38, Nồi cơm điện
+133,38,Hút bụi- lau nhà
+134,39,Hút mùi-ẩm-lọc KK
+135,39, Hàng KM GD
+136,39, Lò Vi sóng
+137,39,Nồi-Chảo-Vỉ nướng
+138,39, Máy xay- vắt-pha
+139,39, Ấm- bình thủy
+140,39, Nồi cơm điện
+141,39,Lò nướng
+142,40,Hút mùi-ẩm-lọc KK
+143,40, Quạt mát
+144,40, Sưởi- quạt sưởi
+145,40, Hàng KM GD
+146,40,Cây nước-Lọc nước
+147,40,Thiêt bị điện- cơ
+148,41,Hút mùi-ẩm-lọc KK
+149,41, Lò Vi sóng
+150,41,Hút bụi- lau nhà
+151,42,Hút mùi-ẩm-lọc KK
+152,42, Bếp điện
+153,42, Sưởi- quạt sưởi
+154,42, Hàng KM GD
+155,42,Nồi-Chảo-Vỉ nướng
+156,42, Máy xay- vắt-pha
+157,42, Máy sấy tóc
+158,42, Ấm- bình thủy
+159,42, Nồi cơm điện
+160,42, Bàn là
+161,42, Bếp ga
+162,43,Hút mùi-ẩm-lọc KK
+163,43, Bếp điện
+164,43, Hàng KM GD
+165,43, Máy xay- vắt-pha
+166,43, Máy sấy- rửa bát
+167,43,Hút bụi- lau nhà
+168,43, Bàn là
+169,43,Lò nướng
+170,44,Hút mùi-ẩm-lọc KK
+171,44, Bếp điện
+172,44, Hàng KM GD
+173,44, Máy sấy- rửa bát
+174,45,Hút mùi-ẩm-lọc KK
+175,45,Hút bụi- lau nhà
+176,46,Hút mùi-ẩm-lọc KK
+177,46, Bếp điện
+178,46, Hàng KM GD
+179,46, Máy xay- vắt-pha
+180,47,Hút mùi-ẩm-lọc KK
+181,47, Quạt mát
+182,47, Sưởi- quạt sưởi
+183,47,Nồi-Chảo-Vỉ nướng
+184,47,Thiêt bị điện- cơ
+185,47, Nồi cơm điện
+186,48,Hút mùi-ẩm-lọc KK
+187,49,Hút mùi-ẩm-lọc KK
+188,49, Bếp điện
+189,49, Hàng KM GD
+190,49,Cây nước-Lọc nước
+191,49,Nồi-Chảo-Vỉ nướng
+192,49, Máy xay- vắt-pha
+193,49, Máy sấy tóc
+194,49, Ấm- bình thủy
+195,49, Nồi cơm điện
+196,49, Máy sấy- rửa bát
+197,49, Bàn là
+198,49, Bếp ga
+199,49, Quạt mát
+200,50,Hút mùi-ẩm-lọc KK
+201,50, Bếp điện
+202,50,Lò nướng
+203,51,Hút mùi-ẩm-lọc KK
+204,52,Hút mùi-ẩm-lọc KK
+205,52, Bếp điện
+206,52, Đồ gia dụng
+207,52, Hàng KM GD
+208,52,Nồi-Chảo-Vỉ nướng
+209,52, Máy xay- vắt-pha
+210,52, Máy sấy tóc
+211,52, Ấm- bình thủy
+212,52, Máy sấy- rửa bát
+213,52, Bàn là
+214,53,Hút mùi-ẩm-lọc KK
+215,53, Điều hoà
+216,54,Hút mùi-ẩm-lọc KK
+217,54, Bếp điện
+218,54, Máy sấy- rửa bát
+219,55, Tủ lạnh
+220,56, Điều hoà
+221,57, Điều hoà
+222,58, Tủ đông- mát
+223,59,Phụ kiện HA
+224,60,Phụ kiện HA
+225,60, Hàng KM HA
+226,61, Quạt mát
+227,62, Quạt mát
+228,62, Hàng KM GD
+229,62, Lò Vi sóng
+230,62,Nồi-Chảo-Vỉ nướng
+231,62, Máy xay- vắt-pha
+232,62, Máy sấy tóc
+233,62, Ấm- bình thủy
+234,62, Nồi cơm điện
+235,62,Hút bụi- lau nhà
+236,62, Bàn là
+237,63, Quạt mát
+238,63, Bếp điện
+239,63, Sưởi- quạt sưởi
+240,63,Nồi-Chảo-Vỉ nướng
+241,63, Ấm- bình thủy
+242,63, Máy sấy- rửa bát
+243,63, Bàn là
+244,63,Lò nướng
+245,63, Máy xay- vắt-pha
+246,64, Quạt mát
+247,64,Tủ rượu
+248,65, Quạt mát
+249,65, Hàng KM GD
+250,66, Quạt mát
+251,67, Quạt mát
+252,68, Quạt mát
+253,68, Nồi cơm điện
+254,68, Máy sấy- rửa bát
+255,69, Quạt mát
+256,69, Bếp điện
+257,69, Hàng KM GD
+258,69,Nồi-Chảo-Vỉ nướng
+259,69, Máy xay- vắt-pha
+260,69, Nồi cơm điện
+261,70, Bếp điện
+262,70, Hàng KM GD
+263,70, Lò Vi sóng
+264,70,Nồi-Chảo-Vỉ nướng
+265,70, Máy xay- vắt-pha
+266,70, Máy sấy tóc
+267,70, Ấm- bình thủy
+268,70, Nồi cơm điện
+269,70, Bàn là
+270,70,Lò nướng
+271,71, Bếp điện
+272,71, Hàng KM GD
+273,71,Nồi-Chảo-Vỉ nướng
+274,71, Máy xay- vắt-pha
+275,71, Ấm- bình thủy
+276,72, Bếp điện
+277,72, Máy sấy- rửa bát
+278,72,Lò nướng
+279,73, Bếp điện
+280,74, Đồ gia dụng
+281,75, Đồ gia dụng
+282,76, Đồ gia dụng
+283,77, Đồ gia dụng
+284,77, Hàng KM GD
+285,78, Đồ gia dụng
+286,79, Đồ gia dụng
+287,80, Đồ gia dụng
+288,81, Đồ gia dụng
+289,82, Đồ gia dụng
+290,83, Đồ gia dụng
+291,83, Hàng KM GD
+292,84, Đồ gia dụng
+293,85, Đồ gia dụng
+294,86, Đồ gia dụng
+295,87, Đồ gia dụng
+296,88, Đồ gia dụng
+297,89, Đồ gia dụng
+298,90, Sưởi- quạt sưởi
+299,90, Hàng KM GD
+300,90,Cây nước-Lọc nước
+301,90, Máy xay- vắt-pha
+302,91, Sưởi- quạt sưởi
+303,91,Lò nướng
+304,92, Sưởi- quạt sưởi
+305,92,Nồi-Chảo-Vỉ nướng
+306,92, Máy xay- vắt-pha
+307,92, Nồi cơm điện
+308,93, Sưởi- quạt sưởi
+309,94, Sưởi- quạt sưởi
+310,94,Cây nước-Lọc nước
+311,95, Bình nóng lạnh
+312,95, Hàng KM GD
+313,95, Phụ kiện
+314,96, Bình nóng lạnh
+315,96, Hàng KM GD
+316,97, Bình nóng lạnh
+317,98, Hàng KM GD
+318,99, Hàng KM GD
+319,100, Hàng KM GD
+320,100,Cây nước-Lọc nước
+321,101, Hàng KM GD
+322,102, Hàng KM GD
+323,102, Nồi cơm điện
+324,102, Máy sấy- rửa bát
+325,103, Hàng KM GD
+326,103,Nồi-Chảo-Vỉ nướng
+327,103, Máy xay- vắt-pha
+328,103, Ấm- bình thủy
+329,103, Nồi cơm điện
+330,103, Bàn là
+331,104, Hàng KM GD
+332,104,Cây nước-Lọc nước
+333,104, Phụ kiện
+334,105, Hàng KM GD
+335,106, Hàng KM GD
+336,106,Hút bụi- lau nhà
+337,107, Hàng KM GD
+338,108,Nồi-Chảo-Vỉ nướng
+339,108, Máy xay- vắt-pha
+340,108, Ấm- bình thủy
+341,109,Thiêt bị điện- cơ
+342,110,Thiêt bị điện- cơ
+343,110,Hút bụi- lau nhà
+344,110, Hàng KM GD
+345,111,Thiêt bị điện- cơ
+346,112, Máy xay- vắt-pha
+347,112, Ấm- bình thủy
+348,113,Tivi
+349,113,Hàng KM AV
+350,113,Audio
+351,113,Phụ kiện AV
+352,114,Tivi
+353,114,Hàng KM AV
+354,114,Audio
+355,114,Phụ kiện AV
+356,115,Tivi
+357,115,Audio
+358,116,Tivi
+359,116,Hàng KM AV
+360,116,Audio
+361,116,Phụ kiện AV
+362,117,Tivi
+363,117,Hàng KM AV
+364,118,Tivi
+365,119,Tivi
+366,120,Tivi
+367,121,Hàng KM AV
+368,122,Hàng KM AV
+369,123,Hàng KM AV
+370,124,Hàng KM AV
+371,125,Hàng KM AV
+372,126,Hàng KM AV
+373,127,Hàng KM AV
+374,128,Hàng KM AV
+375,129,Hàng KM AV
+376,130,Hàng KM AV
+377,131, Ấm- bình thủy
+378,131, Nồi cơm điện
+379,132, Ấm- bình thủy
+380,132, Nồi cơm điện
+381,132, Đồ gia dụng
+382,133, Ấm- bình thủy
+383,134, Nồi cơm điện
+384,134, Ấm- bình thủy
+385,135, Nồi cơm điện
+386,136,Hút bụi- lau nhà
+387,137,Hút bụi- lau nhà
+388,138, Bếp ga
+389,139, Bếp ga
+390,140,Audio
+391,140,Phụ kiện AV
+392,141,Audio
+393,142,Điện thoại
+394,142,Máy VP
+395,142,Phụ kiện
+396,142,Kỹ thuật số
+397,142,Tablet
+398,143,Điện thoại
+399,143,Phụ kiện
+400,144,Điện thoại
+401,144,Phụ kiện
+402,144,Kỹ thuật số
+403,144,Tablet
+404,145,Điện thoại
+405,146,Điện thoại
+406,146,Phụ kiện
+407,147,Điện thoại
+408,147,Phụ kiện
+409,148,Điện thoại
+410,148,Phụ kiện
+411,148,Laptop
+412,148,MT để bàn
+413,148,Kỹ thuật số
+414,148,Tablet
+415,149,Điện thoại
+416,150,Điện thoại
+417,150,Phụ kiện
+418,151,Máy VP
+419,152,Máy VP
+420,152,Phụ kiện
+421,152,Kỹ thuật số
+422,153,Máy VP
+423,154,Máy VP
+424,154,Phụ kiện
+425,154,Laptop
+426,154,MT để bàn
+427,155,Máy VP
+428,156,Máy VP
+429,156,Phụ kiện
+430,156,Laptop
+431,156,MT để bàn
+432,157,Máy VP
+433,158,Máy VP
+434,158,Phụ kiện
+435,158,Laptop
+436,159,Máy VP
+437,159,Phụ kiện
+438,159,Laptop
+439,159,MT để bàn
+440,159,Tablet
+441,160,Máy VP
+442,161,Phụ kiện
+443,162,Phụ kiện
+444,163,Phụ kiện
+445,164,Phụ kiện
+446,165,Phụ kiện
+447,166,Phụ kiện
+448,167,Phụ kiện
+449,168,Phụ kiện
+450,168,Kỹ thuật số
+451,168,Điện thoại
+452,169,Phụ kiện
+453,170,Phụ kiện
+454,171,Phụ kiện
+455,172,Phụ kiện
+456,173,Phụ kiện
+457,174,Phụ kiện
+458,174,Laptop
+459,174,MT để bàn
+460,175,Phụ kiện
+461,176,Phụ kiện
+462,177,Phụ kiện
+463,178,Phụ kiện
+464,179,Phụ kiện
+465,180,Phụ kiện
+466,181,Phụ kiện
+467,182,Phụ kiện
+468,183,Phụ kiện
+469,184,Phụ kiện
+470,185,Phụ kiện
+471,186,Phụ kiện
+472,187,Phụ kiện
+473,188,Phụ kiện
+474,189,Phụ kiện
+475,190,Phụ kiện
+476,191,Phụ kiện
+477,192,Phụ kiện
+478,193,Phụ kiện
+479,194,Phụ kiện
+480,195,Phụ kiện
+481,196,Phụ kiện
+482,197,Phụ kiện
+483,198,Phụ kiện
+484,199,Phụ kiện
+485,200,Phụ kiện
+486,201,Phụ kiện
+487,202,Phụ kiện
+488,203,Phụ kiện
+489,204,Phụ kiện
+490,205,Phụ kiện
+491,206,Phụ kiện
+492,207,Phụ kiện
+493,208,Phụ kiện
+494,209,Phụ kiện
+495,210,Phụ kiện
+496,211,Phụ kiện
+497,212,Phụ kiện
+498,213,Phụ kiện
+499,214,Phụ kiện
+500,215,Phụ kiện
+501,216,Phụ kiện
+502,217,Phụ kiện
+503,218,Phụ kiện
+504,219,Phụ kiện
+505,220,Phụ kiện
+506,221,Phụ kiện
+507,222,Phụ kiện
+508,223,Phụ kiện
+509,224,Phụ kiện
+510,225,Phụ kiện
+511,226,Phụ kiện
+512,227,Phụ kiện
+513,228,Phụ kiện
+514,229,Phụ kiện
+515,230,Phụ kiện
+516,231,Phụ kiện
+517,232,Phụ kiện
+518,233,Phụ kiện
+519,234,Phụ kiện
+520,235,Phụ kiện
+521,236,Phụ kiện
+522,237,Phụ kiện
+523,238,Phụ kiện
+524,239,Phụ kiện
+525,240,Phụ kiện
+526,241,Phụ kiện
+527,242,Phụ kiện
+528,243,Phụ kiện
+529,244,Phụ kiện
+530,245,Phụ kiện
+531,246,Phụ kiện
+532,246,Laptop
+533,247,Phụ kiện
+534,248,Phụ kiện
+535,249,Phụ kiện
+536,250,MT để bàn
+537,251,Phụ kiện AV
+538,252,Phụ kiện AV
+539,253,Phụ kiện AV
+540,254,Phụ kiện AV
+541,255, Hàng KM HA
+542,256,Hút mùi-ẩm-lọc KK
+543,257, Đồ gia dụng
+544,258, Hàng KM GD
+545,259,Cây nước-Lọc nước
+546,259, Phụ kiện
+547,260,Cây nước-Lọc nước
+548,260, Phụ kiện
+549,261,Nồi-Chảo-Vỉ nướng
+550,262, Làm đẹp- CSSK
+551,263,Phụ kiện AV
+552,264,Hàng KM AV
+553,265,Audio
+554,266,Audio
+555,267,Audio
+556,268,Audio
+557,269,Phụ kiện
+558,270,Phụ kiện AV
+559,271,Điện thoại
+560,272,Phụ kiện
+561,273,Phụ kiện
+562,274,Phụ kiện
+563,275,Phụ kiện
+564,276,Phụ kiện
+565,277,Phụ kiện
+566,278,Phụ kiện

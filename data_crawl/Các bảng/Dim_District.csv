@@ -1,0 +1,223 @@
+﻿District_ID,District
+1,Quận Đống Đa
+2,Quận Thanh Xuân
+3,Quận Hoàng Mai
+4,H.Thanh Trì
+5,H. Chương Mỹ
+6,Quận Ba Đình
+7,Quận Tây Hồ
+8,Quận Long Biên
+9,Quận Cầu Giấy
+10,Quận Nam Từ Liêm
+11,Quận Bắc Từ Liêm
+12,Quận Hà Đông
+13,Quận Hoàn Kiếm
+14,H.Sóc Sơn
+15,H. Hoài Đức
+16,H. Phúc Thọ
+17,Quận Hai Bà Trưng
+18,H.Gia Lâm
+19,TX. Sơn Tây
+20,H. Ứng Hòa
+21,H. Thanh Oai
+22,H. Thạch Thất
+23,H. Đan Phượng
+24,H. Mê Linh
+25,H. Mỹ Đức
+26,H.Đông Anh
+27,H. Ba Vì
+28,H. Phú Xuyên
+29,H. Quốc Oai
+30,H. Thường Tín
+31,H.Bình Giang
+32,TP. Nha Trang
+33,TP. Sầm Sơn
+34,H. Nga Sơn
+35,H. Hoằng Hóa
+36,H. Quảng Xương
+37,TP. Thanh Hoá
+38,H. Tĩnh Gia
+39,H. Bá Thước
+40,H. Thọ Xuân
+41,H. Hậu Lộc
+42,H. Triệu Sơn
+43,H. Như Thanh
+44,H. Thạch Thành
+45,H. Đông Sơn
+46,H. Nông Cống
+47,H. Quan Hóa
+48,H. Vĩnh Lộc
+49,H. Cẩm Thủy
+50,H. Quan Sơn
+51,TX. Bỉm Sơn
+52,H. Yên Định
+53,H. Hà Trung
+54,H. Thường Xuân
+55,H. Thiệu Hóa
+56,H. Như Xuân
+57,H. Ngọc Lặc
+58,TP. Vinh
+59,H. Con Cuông
+60,H. Quỳnh Lưu
+61,H. Diễn Châu
+62,H. Nghĩa Đàn
+63,H. Hưng Nguyên
+64,H. Đô Lương
+65,H. Nghi Lộc
+66,H. Yên Thành
+67,H. Nam Đàn
+68,H. Quỳ Hợp
+69,TX. Cửa Lò
+70,H. Quỳ Châu
+71,H. Thanh Chương
+72,H. Tương Dương
+73,H. Anh Sơn
+74,TP. Hạ Long
+75,None
+76,TP. Uông Bí
+77,TP. Cẩm Phả
+78,H. Vân Đồn
+79,H.Tiên Yên
+80,H. Bình Liêu
+81,TP. Móng Cái
+82,TX. Đông Triều
+83,TP. Thái Nguyên
+84,H. Phú Bình
+85,H. Phú Lương
+86,TP. Sông Công
+87,H. Đồng Hỷ
+88,H. Đại Từ
+89,TX. Phổ Yên
+90,H. Định Hoá
+91,Q. Lê Chân
+92,Q. Hồng Bàng
+93,Q. Kiến An
+94,H. An Dương
+95,H. Thủy Nguyên
+96,Q. Ngô Quyền
+97,Q. Hải An
+98,Q. Dương Kinh
+99,H. Tiên Lãng
+100,H. Bạch Long Vĩ
+101,H. Kiến Thụy
+102,H. An Lão
+103,TP. Vĩnh Yên
+104,H. Bình Xuyên
+105,H. Yên Lạc
+106,H. Vĩnh Tường
+107,H. Sông Lô
+108,H. Tam Đảo
+109,H. Tam Dương
+110,TP. Phúc Yên
+111,H. Lập Thạch
+112,H. Đông Hưng
+113,TP. Thái Bình
+114,H. Tiền Hải
+115,H. Kiến Xương
+116,H. Hưng Hà
+117,H. Vũ Thư
+118,H. Quỳnh Phụ
+119,H. Thái Thuỵ
+120,H. Nghĩa Hưng
+121,H. Xuân Trường
+122,H. Ý Yên
+123,TP. Nam Định
+124,H. Nam Trực
+125,H. Giao Thủy
+126,H. Mỹ Lộc
+127,H. Hải Hậu
+128,H. Trực Ninh
+129,H. Vụ Bản
+130,H.Yên Mỹ
+131,H.Văn Giang
+132,H.Khoái Châu
+133,H.Ân Thi
+134,TP.Hưng Yên
+135,H.Kim Động
+136,H.Phù Cừ
+137,H.Văn Lâm
+138,H.Tiên Lữ
+139,H.Yên Mô
+140,H.Kim Sơn
+141,TP.Ninh Bình
+142,TP.Tam Điệp
+143,H.Hoa Lư
+144,H.Nho Quan
+145,H.Gia Viễn
+146,H. Tứ Kỳ
+147,TP. Hải Dương
+148,TX. Kinh Môn
+149,H. Thanh Miện
+150,H. Thanh Hà
+151,H. Ninh Giang
+152,H. Nam Sách
+153,H. Kim Thành
+154,H. Gia Lộc
+155,H. Cẩm Giàng
+156,TP. Chí Linh
+157,H. Từ Sơn
+158,H. Thuận Thành
+159,H. Lương Tài
+160,TP. Bắc Ninh
+161,H. Quế Võ
+162,H. Tiên Du
+163,H. Yên Phong
+164,H. Gia Bình
+165,TP Yên Bái
+166,H.Yên Bình
+167,TP. Tuyên Quang
+168,H. Sơn Dương
+169,TX. Duy Tiên
+170,H. Thanh Liêm
+171,H. Bình Lục
+172,H. Kim Bảng
+173,TP. Phủ Lý
+174,H. Lý Nhân
+175,TP. Lạng Sơn
+176,H. Chi Lăng
+177,TX.Phú Thọ
+178,H.Lâm Thao
+179,H.Tam Nông
+180,H.Thanh Thủy
+181,H.Hạ Hoà
+182,TP. Việt Trì
+183,H.Thanh Sơn
+184,TP.Bắc Giang
+185,H.Hiệp Hoà
+186,H.Yên Thế
+187,H.Việt Yên
+188,H.Lục Nam
+189,H.Tân Yên
+190,H.Yên Dũng
+191,H.Lương Sơn
+192,H.Mai Châu
+193,TP.Hoà Bình
+194,H.Yên Thủy
+195,H.Hương Sơn
+196,TP.Hà Tĩnh
+197,H.Nghi Xuân
+198,Q. Cẩm Lệ
+199,Q. Sơn Trà
+200,TP. Lào Cai
+201,TX. SaPa
+202,Châu Thành
+203,Quận Năm
+204,Quận Bình Thạnh
+205,Quận Bốn
+206,H.Sông Mã
+207,TP.Sơn La
+208,H.Bắc Yên
+209,H.Mai Sơn
+210,H.Thuận Châu
+211,H. Mèo Vạc
+212,TP Biên Hoà
+213,Tân Phú
+214,TP. Điện Biên Phủ
+215,TX ThủDầu Một
+216,TP. Đồng Hới
+217,TP.Cao Bằng
+218,Lâm Hà
+219,H.Mường Tè
+220,H.Phong Thổ
+221,TP Vũng Tàu
+222,TP. Đông Hà
